@@ -1,0 +1,48 @@
+from enum import StrEnum
+
+
+class Role(StrEnum):
+    SUPER_ADMIN = "SUPER_ADMIN"
+    ADMIN = "ADMIN"
+    DIRECTOR = "DIRECTOR"
+    MANAGER = "MANAGER"
+    APPROVER = "APPROVER"
+    EMPLOYEE = "EMPLOYEE"
+    AUDITOR = "AUDITOR"
+
+
+class DocumentStatus(StrEnum):
+    DRAFT = "DRAFT"
+    REGISTERED = "REGISTERED"
+    ON_APPROVAL = "ON_APPROVAL"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    IN_PROGRESS = "IN_PROGRESS"
+    COMPLETED = "COMPLETED"
+    ARCHIVED = "ARCHIVED"
+    CANCELLED = "CANCELLED"
+
+
+class ApprovalDecision(StrEnum):
+    APPROVE = "APPROVE"
+    REJECT = "REJECT"
+    REQUEST_CHANGES = "REQUEST_CHANGES"
+    COMMENT = "COMMENT"
+    DELEGATE = "DELEGATE"
+    ESCALATE = "ESCALATE"
+
+
+class WorkflowInstanceStatus(StrEnum):
+    RUNNING = "RUNNING"
+    COMPLETED = "COMPLETED"
+    CANCELLED = "CANCELLED"
+    FAILED = "FAILED"
+    WAITING = "WAITING"
+
+
+class TaskStatus(StrEnum):
+    TODO = "TODO"
+    IN_PROGRESS = "IN_PROGRESS"
+    DONE = "DONE"
+    CANCELLED = "CANCELLED"
+
